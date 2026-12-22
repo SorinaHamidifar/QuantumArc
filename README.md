@@ -19,7 +19,7 @@ def run():
 
     # Demo functionality
     data = [10, 20, 30, 40, 50]
-    print("🔁 Functional Map Demo:", pat(lambda x: x * 2, data))
+    print("🔁 Functional Map Demo:", patterns(lambda x: x * 2, data))
     print("⚡ Performance Metric:", performance.benchmark(lambda: sum(range(1_000_000))))
     print("🏗️ Scalable Aggregation:", performance.chunk_sum(data, chunk_size=2))
 
